@@ -1,7 +1,5 @@
 import { ImageResponse } from "next/og";
 
-export const runtime = "edge";
-
 export const alt = "BIP39 Word Recovery Tool - Fix Misspelled Seed Phrase Words";
 export const size = {
   width: 1200,
